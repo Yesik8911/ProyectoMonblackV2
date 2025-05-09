@@ -1,0 +1,808 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Estilos generales */
+body {
+    font-family:Georgia,"Times new roman", serif,sans-serif;
+    font-size: 1.2rem;
+    background: linear-gradient(to right, rgba(49, 49, 47, 0.8), rgba(194, 103, 50, 0.8), rgba(6, 24, 26, 0.8)),no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    text-align: center;
+    margin: 0 auto;
+    background-attachment: fixed;
+}
+
+/* Encabezado */
+
+header { 
+    background-color:rgb(206, 176, 10);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+#logo{
+    width: 40%;
+    height: auto;
+    border-radius: 15%;
+    letter-spacing: 5px;
+    font-size: 1.2em;
+}
+
+nav ul 
+{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+}
+
+nav ul li 
+{
+    display: inline-block;
+   
+    
+}
+
+nav ul li a 
+{
+    display: block;
+    padding: 0.5rem 1rem;
+    color: #f8f8f8;
+    transition: all 0.4s linear;
+    border-radius: 5px;
+    
+}
+nav ul li a:hover
+{
+    background: #857c7c;
+}
+
+
+/* Sección Principal */
+
+.hero {
+    
+    margin: 50px auto;
+    padding: 50px;
+    background-color: rgb(192, 186, 162);
+    border-radius: 10px;
+    box-shadow: 0 8px 12px rgba(212, 130, 23, 0.733);
+    max-width: 90%;
+    width: 600px;
+    
+}
+
+.hero h2 {
+    color: #0c1649;
+    
+}
+
+.btn {
+    display: inline-block;
+    width: auto;
+    padding: 10px 20px;
+    background-color: #857c7c;
+    color: #241717;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color:#f3a808;
+}
+
+/* Pie de página */
+footer {
+    margin-top: 50px;
+    padding: 1.5rem 0;
+    background-color: rgb(206, 176, 10);
+    color: white;
+    text-align: center;
+}
+
+
+/* ====== Estilos del Login ====== */
+
+.login-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: linear-gradient(to right, rgba(49, 49, 47, 0.8), rgba(194, 103, 50, 0.8), rgba(6, 24, 26, 0.8)),no-repeat center center fixed;
+    border-radius: 10px;
+    box-shadow: 0 8px 12px rgba(212, 130, 23, 0.733);
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #0c1649;
+}
+
+.login-container label 
+{
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.login-container input, 
+.login-container select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+
+}
+
+.login-container select {
+    background-color: white;
+    cursor: pointer;
+}
+
+.login-container select:focus {
+    border-color: rgb(206, 176, 10);
+    outline: none;
+}
+
+.login-container .btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #857c7c;
+    color: rgb(36, 31, 31);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-container .btn:hover {
+    background-color: rgb(206, 176, 10);
+}
+
+.register-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register-text a {
+  
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+    color: #0c1649;
+}
+
+#mensaje-rol {
+    margin-top: 15px;
+    font-weight: bold;
+    color: green;
+
+    text-align: center;
+}
+
+/* ====== Estilos del Registro ====== */
+
+.registro-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    background: linear-gradient(to right, rgba(49, 49, 47, 0.8), rgba(194, 103, 50, 0.8), rgba(6, 24, 26, 0.8)),no-repeat center center fixed;
+
+}
+
+.registro-container h2 {
+    margin-bottom: 20px;
+    color: #0c1649;
+}
+
+    
+.registro-container label {
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.registro-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.registro-container .btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #857c7c;
+    color: rgb(24, 23, 23);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.registro-container .btn:hover {
+    background-color: #f3a808;
+}
+
+.register-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: rgb(192, 186, 162);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* ====== Estilos de Productos ====== */
+
+.productos-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    text-align: center;
+    background: linear-gradient(to right, rgba(49, 49, 47, 0.8), rgba(194, 103, 50, 0.8), rgba(6, 24, 26, 0.8)),no-repeat center center fixed;
+    
+}
+
+.productos-container h2 {
+    color: #0c1649;
+    margin-bottom: 20px;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.producto {
+    background: rgb(192, 186, 162);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.producto img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.producto h3 {
+    margin: 10px 0;
+    color: #0c1649;
+}
+
+.producto p {
+    font-size: 20px;
+    color: #555;
+}
+
+.precio {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: #d9534f;
+    margin: 10px 0;
+}
+
+.producto .btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #857c7c;
+    color: rgb(24, 23, 23);
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.producto .btn:hover {
+    background-color: #f3a808;
+}
+
+/* ====== Estilos de Ventas ====== */
+.ventas-container {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    background: linear-gradient(to right, rgba(49, 49, 47, 0.8), rgba(194, 103, 50, 0.8), rgba(6, 24, 26, 0.8)),no-repeat center center fixed;
+    border-radius: 5%;
+}
+
+
+.ventas-container h2 {
+    color: #0c1649;
+    margin-bottom: 20px;
+    border-radius: 5%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    margin: auto;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #f3a808;
+    color: white;
+}
+
+.btn {
+    background-color: #857c7c;
+    color: rgb(24, 23, 23);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #f3a808;
+}
+
+
+/* ====== Estilos de Clientes ====== */
+.clientes-container {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+    background: linear-gradient(to right, rgba(49, 49, 47, 0.8), rgba(194, 103, 50, 0.8), rgba(6, 24, 26, 0.8)),no-repeat center center fixed;
+}
+
+.clientes-container h2 {
+    color:#0c1649;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: rgb(192, 186, 162);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    margin: auto;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #f3a808;
+    color: white;
+}
+
+.btn {
+    background-color: #857c7c;
+    color: rgb(24, 23, 23);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #f3a808;
+}
+
+/* ====== Estilos de los botones de acción ====== */
+.btn-editar {
+    background-color: #f3a808;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-editar:hover {
+    background-color: #c68c00;
+}
+
+.btn-eliminar {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-eliminar:hover {
+    background-color: #c0392b;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #0c1649;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+button {
+    background-color: #f3a808;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #c58c00;
+}
+
+main {
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #0c1649;
+    color: white;
+}
+
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #ce940a;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    background-color: #857c7c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #f3a808;
+}
+
+main {
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 800px;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #0c1649;
+    color: white;
+}
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* ====== Estilos de admin ====== */
+
+/* Contenedor principal del panel */
+.admin-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+#logo {
+    width: 60px;
+    height: auto;
+}
+
+/* Secciones del panel */
+.section {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Formulario */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.formulario input,
+.formulario select {
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    border: none;
+    border-radius: 5px;
+    background:rgb(192, 186, 162);
+    color: rgb(255, 255, 255);
+    font-size: 1em;
+}
+
+.formulario input::placeholder {
+    color: #0c1649;
+}
+
+
+
+/*estilo vendedor */
+
+button {
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    background-color: #857c7c;
+    color: white;
+    border-radius: 5px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #0c1649;
+    color: white;
+}
+
+/*Estilo ventas*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #ffcc00;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color:rgb(206, 176, 10);
+}
+
+
+/*estilo factura*/
+#facturasContainer {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #ffcc00;
+}
+
+button {
+    background-color:#857c7c;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: rgb(206, 176, 10);
+}

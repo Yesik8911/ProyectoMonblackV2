@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factura -Cerveza y Licores Monblack</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo"></a>
+        <a href="facturas.html"><img src="img/logo.jpg" id="logo" alt="Logo de Licores Monblack"></a>
+        <h1>Cerveza y Licores Monblack</h1>
+    </header>
+    
+    <h1>Factura</h1>
+    <h2>Datos del Cliente</h2>
+    <p><strong>Nombre:</strong> <span id="nombreCliente"></span></p>
+    <p><strong>Correo:</strong> <span id="correoCliente"></span></p>
+    <p><strong>Método de Pago:</strong> <span id="metodoPago"></span></p>
+    
+    <h2>Detalles de Compra</h2>
+    <table id="tablaFactura">
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Unidades</th>
+                <th>Referencia</th>
+                <th>Precio Unitario</th>
+                <th>Subtotal</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4"><strong>Total:</strong></td>
+                <td id="totalFactura">$0</td>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <button onclick="window.print()">Imprimir Factura</button>
+    <a href="ventas.html"><button>Volver</button></a>
+    
+    <footer>
+        <p>El exceso de alcohol es perjudicial para la salud.<br>
+            Ley 30 de 1986. Prohíbase el expendio de bebidas embriagantes a menores de edad y mujeres embarazadas, Ley 124 de 1994.<br>
+            Licores Monblack 2025
+        </p>
+    </footer>
+    <script src="js/facturas.js"></script>
+</body>
+</html>

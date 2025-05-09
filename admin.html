@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración - Cerveza y Licores Monblack</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.jpg" id="logo" alt="Logo de Licores Monblack">
+        <h1>Cerveza y Licores Monblack</h1>
+        <h2>Administración</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="login.html">Iniciar Sesión</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="ventas.html">Ventas</a></li>
+                <li><a href="clientes.html">Clientes</a></li>
+                <li><a href="vendedor.html">Vendedor</a></li>
+                <li><a href="facturas.html">Facturas</a></li>
+                
+            </ul>
+        </nav>
+        <button onclick="cerrarSesion()" class="btn">Cerrar Sesión</button>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#dashboard">Panel de Control</a></li>
+            <li><a href="#productos">Gestión de Inventario</a></li>
+            <li><a href="#ventas">Gestión de Ventas</a></li>
+            <li><a href="#reportes">Reportes</a></li>
+            <li><a href="#usuarios">Gestión de Usuarios</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="dashboard">
+            <h2>Panel de Control</h2>
+            <div class="stats">
+                <div class="stat-item">Ventas Totales: <span id="ventas-totales">$0</span></div>
+                <div class="stat-item">Ingresos: <span id="ingresos">$0</span></div>
+                <div class="stat-item">Inventario Actual: <span id="inventario">0 productos</span></div>
+            </div>
+        </section>
+
+        <section id="productos">
+            <h2>Gestión de Inventario</h2>
+            <button onclick="mostrarFormularioAgregar()" class="btn">Agregar Producto</button>
+            <div id="formularioProducto" class="formulario" style="display:none;">
+                <input type="text" id="nombre" placeholder="Nombre del Producto">
+                <input type="number" id="precio" placeholder="Precio">
+                <input type="number" id="stock" placeholder="Stock">
+                <button onclick="agregarProducto()" class="btn">Guardar</button>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Precio</th>
+                        <th>Stock</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="listaProductos"></tbody>
+            </table>
+        </section>
+
+        <section id="ventas">
+            <h2>Gestión de Ventas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Venta</th>
+                        <th>Cliente</th>
+                        <th>Total</th>
+                        <th>Fecha</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="listaVentas"></tbody>
+            </table>
+        </section>
+
+        <section id="reportes">
+            <h2>Reportes</h2>
+            <button onclick="generarReporte()" class="btn">Generar Reporte</button>
+            <div id="reporte-contenido"></div>
+        </section>
+
+        <section id="usuarios">
+            <h2>Gestión de Usuarios</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Rol</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="listaUsuarios"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>El exceso de alcohol es perjudicial para la salud.<br>
+            Ley 30 de 1986. Prohíbase el expendio de bebidas embriagantes a menores de edad y mujeres embarazadas, Ley 124 de 1994.<br>
+           Licores Monblack 2025</p>
+    </footer>
+    <script src="js/admin.js"></script>
+</body>
+</html>

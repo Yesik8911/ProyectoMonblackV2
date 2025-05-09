@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clientes - Licores Monblack</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo"></a>
+        <a href="clientes.html"><img src="img/logo.jpg" id="logo" alt="Logo de Licores Monblack"></a>
+        <h1>Cerveza y Licores Monblack</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="ventas.html">Ventas</a></li>
+                <li><a href="login.html">Iniciar Sesión</a></li>
+                <li><a href="registro.html">Registrarse</a></li>
+                <li><a href="vendedor.html">vendedor</a></li>
+                <li><a href="facturas.html">Facturas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="clientes-container">
+            <h2>Registro de Clientes</h2>
+            
+            <form id="cliente-form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Ingrese nombre" required>
+
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" placeholder="Ingrese Correo" required>
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" placeholder="Ingrese Numero de telefono" required>
+
+                <button type="submit" class="btn">Registrar Cliente</button>
+            </form>
+
+            <h3>Lista de Clientes</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Correo</th>
+                        <th>Teléfono</th>
+                        <th>Acciones</th> <!-- Nueva columna -->
+                    </tr>
+                </thead>
+                <tbody id="clientes-lista">
+                    <!-- Aquí se agregarán los clientes registrados -->
+                </tbody>
+                
+                <tbody id="clientes-lista">
+                    <!-- Aquí se agregarán los clientes registrados -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>El exceso de alcohol es perjudicial pra la salud.Ley 30 de 1986.Prohíbase el expendio de bebidas embriagantes a menores de edad y mujeres embarazadas,Ley 124 de 1994.</p>
+        <p>Licores Monblack 2025</p>
+    </footer>
+
+    <script src="js/clientes.js"></script>
+</body>
+</html>
