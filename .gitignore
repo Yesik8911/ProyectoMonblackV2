@@ -1,0 +1,33 @@
+# Dependencias de Node
+node_modules/
+*/node_modules/
+
+# Archivos de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Archivos de build o distribución
+/build
+/dist
+/coverage
+/tmp
+/log
+/logs
+/*.log
+
+# Configuración del sistema operativo
+Thumbs.db
+.DS_Store
+
+# Archivos de editor/IDE
+.vscode/
+.idea/
+
+# Archivos de backend o drivers
+webDriver/
+*.sqlite
+*.bak
+*.zip
