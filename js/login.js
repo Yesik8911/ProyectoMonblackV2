@@ -59,18 +59,3 @@ function cerrarSesion() {
     localStorage.removeItem("rolUsuario");
     window.location.href = "index.html";
 }
-
-// Protege el acceso a admin.html y vendedor.html
-window.onload = function () {
-    let rolUsuario = localStorage.getItem("rolUsuario");
-
-    if (rolUsuario === "admin" && window.location.pathname.includes("admin.html")) {
-        document.body.innerHTML += '<button onclick="cerrarSesion()">Cerrar Sesión</button>';
-    } else if (rolUsuario === "vendedor" && window.location.pathname.includes("vendedor.html")) {
-        document.body.innerHTML += '<button onclick="cerrarSesion()">Cerrar Sesión</button>';
-    } else if (!rolUsuario && (window.location.pathname.includes("admin.html") || window.location.pathname.includes("vendedor.html"))) {
-        alert("Acceso denegado. Debes iniciar sesión.");
-        window.location.href = "login.html";
-    }
-};
-

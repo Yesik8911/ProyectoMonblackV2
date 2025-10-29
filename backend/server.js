@@ -1,17 +1,31 @@
 const express = require('express');
-const path = require('path');
 const app = express();
+const db = require('./db');
+const cors = require('cors');
+const port = 3001;
 
-// Servir archivos estáticos (HTML, CSS, JS, imágenes)
-app.use(express.static(path.join(__dirname, '../')));
+// Middlewares
+app.use(cors());
+app.use(express.json());
 
-// Ruta por defecto → index.html
-app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, '../index.html'));
-});
+// Rutas
+const productosRoutes = require('./routes/productos.routes');
+app.use('/api/productos', productosRoutes);
 
-// Servidor en puerto 5000
-const port = 5000;
-app.listen(port, () => {
-  console.log(`✅ Servidor corriendo en: http://localhost:${port}`);
+const clientesRoutes = require('./routes/clientes.routes');
+app.use('/api/clientes', clientesRoutes);
+
+const ventasRoutes = require('./routes/ventas.routes');
+app.use('/api/ventas', ventasRoutes);
+
+const detalleVentaRoutes = require('./routes/detalleventa.routes');
+app.use('/api/detalleventa', detalleVentaRoutes);
+
+const usuariosRoutes = require('./routes/usuarios.routes');
+app.use('/api/usuarios', usuariosRoutes);
+
+// Puerto
+const PORT = process.env.PORT || 3001;
+app.listen(PORT, () => {
+    console.log(`✅ Servidor corriendo en el puerto ${PORT}`);
 });
